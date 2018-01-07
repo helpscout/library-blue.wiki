@@ -1,1 +1,1 @@
-![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Landing%20Screens.png?raw=true
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Landing%20Screens.png?raw=true)
