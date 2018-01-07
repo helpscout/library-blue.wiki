@@ -1,3 +1,6 @@
-![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/In%20Browser.jpg?raw=true)
-![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Beacon%20FAB.png?raw=true)
-![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/New%20Message.png?raw=true)
+# Structure & Layering
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Base.png?raw=true) 
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Stacking.png?raw=true) 
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Layers.png?raw=true)
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Layer%20Guides.png?raw=true)
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Article%20Structure.png?raw=true)
