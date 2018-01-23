@@ -1,5 +1,5 @@
 # Base
-![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest//Max-Height.png?raw=true) 
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest//Max-Height.jpg?raw=true) 
 
 # Grid
 ![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Base.png?raw=true) 
