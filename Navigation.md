@@ -1,1 +1,0 @@
-![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Navigation.png?raw=true)
