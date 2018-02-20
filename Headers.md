@@ -5,3 +5,6 @@ There are two headers, both of which are a fixed height. **Small** is typically 
 
 ## Large
 ![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Big%20Headers.png?raw=true)
+
+## Responsive
+![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Responsive%20Headers.png?raw=true)
