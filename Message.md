@@ -1,1 +1,1 @@
-![Embed](https://github.com/helpscout/library-beacon/blob/master/Latest/Message.png?raw=true)
+![Embed](https://github.com/helpscout/library-blue/blob/master/Latest/Message.png?raw=true)
