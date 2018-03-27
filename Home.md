@@ -1,12 +1,12 @@
 ## Contents
 1. [Chat & Articles](./Chat-&-Articles)
-2. [FAB](../FAB)
-3. [Forms](../Forms)
-4. [Headers](../Headers)
-5. [Initial Screens](../Initial-Screens)
-6. [Message](../Message)
-7. [Mobile](../Mobile)
-8. [Overlays](../Overlays)
+2. [FAB](./FAB)
+3. [Forms](./Forms)
+4. [Headers](./Headers)
+5. [Initial Screens](./Initial-Screens)
+6. [Message](./Message)
+7. [Mobile](./Mobile)
+8. [Overlays](./Overlays)
 9. [Previous Messages](../Previous-Messages)
 
 
