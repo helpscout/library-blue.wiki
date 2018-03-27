@@ -1,5 +1,5 @@
 ## Contents
-1. [Chat & Articles](../Chat-&-Articles)
+1. [Chat & Articles](./Chat-&-Articles)
 2. [FAB](../FAB)
 3. [Forms](../Forms)
 4. [Headers](../Headers)
