@@ -1,1 +1,1 @@
-![Embed](https://github.com/helpscout/library-blue/blob/master/Latest/Overlays.png?raw=true) 
+![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Overlays.png?raw=true) 
