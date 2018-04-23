@@ -7,7 +7,7 @@
 6. [Message](./Message)
 7. [Mobile](./Mobile)
 8. [Overlays](./Overlays)
-9. [Previous Messages](../Previous-Messages)
+9. [Previous Messages](./Previous-Messages)
 
 
 ## Base
