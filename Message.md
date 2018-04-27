@@ -1,1 +1,0 @@
-![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Message.png?raw=true)
