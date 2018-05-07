@@ -1,2 +1,5 @@
 ![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/HS%20App/Chat/Sidebar.png?raw=true) 
 ![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/HS%20App/Chat/Components.png?raw=true) 
+![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/HS%20App/Chat/Base.png?raw=true) 
+![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/HS%20App/Chat/Convo/Default.png?raw=true) 
+![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/HS%20App/Chat/Convo/Waiting.png?raw=true) 
