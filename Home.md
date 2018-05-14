@@ -1,3 +1,6 @@
 Blue contains components that have been created outside the [HS App UI Library](https://github.com/helpscout/library-hsapp) and form the base of Beacon Embed, Beacon Chat UI and Timeline.
 
 ![Embed](https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Core%20UI.png) 
+
+# Example Images
+<img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Article.jpg" width="49%"> <img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Ask%20Home.jpg" width="49%"><img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Beacon%20Chat.jpg" width="49%"> <img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Initial.jpg" width="49%"> <img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Message.jpg" width="49%"> <img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Notification.jpg" width="49%"> <img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Previous%20Messages%20Home.jpg" width="49%"> <img src="https://raw.githubusercontent.com/helpscout/library-blue/master/Latest/Beacon/Examples/Results.jpg" width="49%">
